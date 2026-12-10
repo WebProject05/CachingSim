@@ -704,3 +704,198 @@ Paper-Proposed : 44.12% | 37.26% | 55.88% | 51.40% | 97.72% | 659.94 | 16588.5
 AdaLife-Pro : 57.72% | 52.38% | 42.28% | 24.24% | 98.75% | 1056.44 | 8479.9
 RUN END   : 2026-11-14T23:27:58+05:30
 
+RUN START : 2026-11-26T15:31:49+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=10000 files=50 capacity=10000.00 MiB eta=1.000 window=1000 concurrent=true
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 60.58% | 58.27% | 39.42% | 39.24% | 97.89% | 305.87 | 524.0
+LRU        : 66.32% | 63.76% | 33.68% | 33.51% | 95.29% | 332.66 | 302.5
+LFU        : 74.64% | 70.81% | 25.36% | 25.16% | 96.58% | 377.70 | 246.5
+SIEVE      : 71.36% | 69.49% | 28.64% | 28.45% | 99.24% | 355.90 | 214.2
+CTD        : 15.94% | 15.15% | 84.06% | 65.45% | 94.81% | 733.64 | 1114.2
+Paper-Proposed : 15.94% | 15.15% | 84.06% | 0.00% | 19.66% | 733.64 | 3458.2
+AdaLife    : 23.89% | 22.46% | 76.11% | 0.00% | 19.66% | 1202.55 | 4288.9
+RUN END   : 2026-11-26T15:31:49+05:30
+
+RUN START : 2026-11-26T15:35:27+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=100 capacity=10000.00 MiB eta=0.000 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 17.51% | 17.31% | 82.49% | 82.47% | 99.30% | 897.37 | 397.0
+LRU        : 17.53% | 17.35% | 82.47% | 82.45% | 99.30% | 900.10 | 89.6
+LFU        : 18.52% | 17.49% | 81.48% | 81.46% | 97.32% | 898.04 | 241.0
+SIEVE      : 18.16% | 17.50% | 81.84% | 81.82% | 93.45% | 929.28 | 119.3
+CTD        : 3.77% | 3.86% | 96.23% | 81.05% | 98.80% | 1769.62 | 839.8
+Paper-Proposed : 3.77% | 3.86% | 96.23% | 0.00% | 25.51% | 1769.62 | 3347.8
+AdaLife    : 4.02% | 4.11% | 95.98% | 0.00% | 37.73% | 1924.98 | 3693.4
+RUN END   : 2026-11-26T15:35:27+05:30
+
+RUN START : 2026-11-26T15:37:42+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=50 capacity=10000.00 MiB eta=1.000 window=10000 concurrent=true
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 60.81% | 58.42% | 39.19% | 39.17% | 99.88% | 3087.13 | 438.7
+LRU        : 66.39% | 63.74% | 33.61% | 33.59% | 96.27% | 3343.48 | 181.9
+LFU        : 74.79% | 70.73% | 25.21% | 25.19% | 96.23% | 3797.15 | 307.7
+SIEVE      : 71.61% | 69.39% | 28.38% | 28.37% | 97.14% | 3593.72 | 216.7
+CTD        : 58.85% | 57.33% | 41.15% | 41.12% | 98.44% | 36464.94 | 554.5
+Paper-Proposed : 62.46% | 57.15% | 37.54% | 25.11% | 94.74% | 32512.66 | 6219.2
+AdaLife    : 76.64% | 71.29% | 23.36% | 13.50% | 94.61% | 55339.36 | 4889.6
+RUN END   : 2026-11-26T15:37:42+05:30
+
+RUN START : 2026-12-10T20:11:23+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=1000000 files=1000 capacity=1500.00 MiB eta=1.100 window=100000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 35.01% | 21.36% | 64.99% | 64.99% | 97.60% | 12934.73 | 188.9
+LRU        : 40.60% | 24.12% | 59.40% | 59.39% | 95.42% | 14901.30 | 52.5
+LFU        : 52.29% | 36.88% | 47.71% | 47.71% | 94.59% | 20552.49 | 93.5
+SIEVE      : 50.92% | 35.14% | 49.08% | 49.08% | 93.70% | 19716.32 | 61.3
+CTD        : 36.26% | 21.92% | 63.74% | 63.74% | 98.57% | 180832.14 | 1115.6
+Paper-Proposed : 42.54% | 22.39% | 57.46% | 34.30% | 88.63% | 166550.23 | 7634.9
+AdaLife    : 53.43% | 37.27% | 46.57% | 32.48% | 98.50% | 289621.27 | 5700.2
+RUN END   : 2026-12-10T20:11:23+05:30
+
+RUN START : 2026-12-10T20:13:00+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=1000000 files=1000 capacity=1500.00 MiB eta=0.950 window=100000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 68.49% | 67.79% | 31.51% | 31.48% | 99.74% | 34731.02 | 156.8
+LRU        : 73.30% | 72.82% | 26.70% | 26.67% | 99.88% | 37250.10 | 44.1
+LFU        : 77.29% | 77.10% | 22.71% | 22.68% | 99.65% | 39168.48 | 88.1
+SIEVE      : 79.16% | 78.79% | 20.84% | 20.81% | 99.94% | 40093.09 | 47.5
+CTD        : 37.04% | 35.84% | 62.96% | 57.09% | 99.87% | 169562.82 | 1746.4
+Paper-Proposed : 37.04% | 35.84% | 62.96% | 0.00% | 26.13% | 169562.82 | 7059.8
+AdaLife    : 48.52% | 47.23% | 51.48% | 0.00% | 20.27% | 299907.16 | 6687.3
+RUN END   : 2026-12-10T20:13:00+05:30
+
+RUN START : 2026-12-10T20:16:01+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=1000 capacity=1000.00 MiB eta=0.950 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 59.73% | 58.78% | 40.27% | 40.08% | 99.73% | 3086.22 | 907.6
+LRU        : 64.75% | 64.09% | 35.24% | 35.05% | 99.73% | 3349.22 | 158.9
+LFU        : 69.72% | 68.94% | 30.28% | 30.09% | 99.67% | 3602.33 | 89.8
+SIEVE      : 72.27% | 71.55% | 27.73% | 27.53% | 99.37% | 3717.87 | 42.5
+CTD        : 55.75% | 54.89% | 44.25% | 42.79% | 99.81% | 25762.13 | 1154.6
+Paper-Proposed : 55.75% | 54.88% | 44.25% | 0.17% | 92.20% | 25757.84 | 12206.9
+AdaLife    : 67.73% | 67.29% | 32.27% | 0.00% | 79.35% | 45091.98 | 10921.8
+RUN END   : 2026-12-10T20:16:01+05:30
+
+RUN START : 2026-12-10T20:16:15+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=1000 capacity=1000.00 MiB eta=1.000 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 64.23% | 63.18% | 35.77% | 35.58% | 99.97% | 3380.94 | 140.8
+LRU        : 69.16% | 68.43% | 30.84% | 30.65% | 99.67% | 3640.40 | 56.7
+LFU        : 75.04% | 74.03% | 24.96% | 24.76% | 99.85% | 3934.23 | 75.9
+SIEVE      : 75.93% | 75.27% | 24.07% | 23.88% | 99.45% | 3975.27 | 42.4
+CTD        : 63.75% | 62.82% | 36.25% | 36.05% | 99.33% | 35667.88 | 1103.9
+Paper-Proposed : 63.84% | 60.55% | 36.16% | 30.07% | 99.74% | 32196.31 | 21551.4
+AdaLife    : 77.20% | 76.30% | 22.80% | 16.41% | 99.98% | 53784.24 | 11812.1
+RUN END   : 2026-12-10T20:16:15+05:30
+
+RUN START : 2026-12-10T20:16:29+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=1000 capacity=1250.00 MiB eta=1.000 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 68.51% | 67.61% | 31.49% | 31.25% | 99.66% | 3642.98 | 166.2
+LRU        : 73.29% | 72.68% | 26.71% | 26.46% | 99.61% | 3897.50 | 80.9
+LFU        : 78.43% | 77.41% | 21.57% | 21.32% | 99.90% | 4145.23 | 102.4
+SIEVE      : 79.15% | 78.41% | 20.85% | 20.60% | 99.55% | 4178.87 | 69.3
+CTD        : 68.13% | 67.34% | 31.87% | 31.62% | 99.56% | 35824.70 | 1129.0
+Paper-Proposed : 68.75% | 67.07% | 31.25% | 22.31% | 99.11% | 33476.21 | 22120.0
+AdaLife    : 80.64% | 80.01% | 19.36% | 10.99% | 99.66% | 56115.44 | 12566.6
+RUN END   : 2026-12-10T20:16:29+05:30
+
+RUN START : 2026-12-10T20:16:54+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=5000000 files=3000 capacity=6.00 MiB eta=0.950 window=500000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 3.11% | 2.07% | 96.89% | 59.88% | 55.96% | 8377.91 | 131.0
+LRU        : 3.13% | 2.09% | 96.87% | 59.85% | 55.96% | 8448.40 | 35.1
+LFU        : 3.20% | 2.12% | 96.80% | 59.78% | 55.96% | 8607.23 | 42.0
+SIEVE      : 3.16% | 2.10% | 96.84% | 59.82% | 55.96% | 8517.49 | 37.7
+CTD        : 3.02% | 2.01% | 96.98% | 59.97% | 55.96% | 119469.67 | 2237.0
+Paper-Proposed : 6.72% | 4.56% | 93.28% | 25.27% | 65.30% | 237524.13 | 9480.6
+AdaLife    : 0.81% | 0.53% | 99.19% | 10.26% | 80.86% | 31020.40 | 14939.3
+RUN END   : 2026-12-10T20:16:54+05:30
+
+RUN START : 2026-12-10T20:17:51+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=1000000 files=1000 capacity=1250.00 MiB eta=1.000 window=100000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 68.53% | 67.60% | 31.47% | 31.44% | 99.49% | 34889.56 | 144.5
+LRU        : 73.43% | 72.76% | 26.57% | 26.54% | 99.65% | 37477.24 | 55.7
+LFU        : 78.78% | 77.72% | 21.22% | 21.19% | 99.72% | 40056.22 | 124.3
+SIEVE      : 79.54% | 79.01% | 20.46% | 20.44% | 99.67% | 40450.61 | 64.2
+CTD        : 68.14% | 67.30% | 31.86% | 31.84% | 99.36% | 360341.89 | 1170.0
+Paper-Proposed : 68.77% | 67.00% | 31.23% | 22.67% | 99.60% | 335190.79 | 19929.1
+AdaLife    : 80.83% | 80.15% | 19.17% | 11.33% | 99.90% | 564083.68 | 9977.3
+RUN END   : 2026-12-10T20:17:51+05:30
+
+RUN START : 2026-12-10T20:19:06+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=1000 capacity=1000.00 MiB eta=0.950 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 59.73% | 58.78% | 40.27% | 40.08% | 99.73% | 3805.78 | 189.0
+LRU        : 64.75% | 64.09% | 35.24% | 35.05% | 99.73% | 4127.82 | 43.5
+LFU        : 69.72% | 68.94% | 30.28% | 30.09% | 99.67% | 4410.89 | 97.5
+SIEVE      : 72.27% | 71.55% | 27.73% | 27.53% | 99.37% | 4526.44 | 47.5
+CTD        : 59.16% | 58.35% | 40.84% | 40.65% | 99.70% | 43200.97 | 1076.1
+Paper-Proposed : 55.03% | 40.89% | 44.97% | 44.66% | 99.31% | 36756.98 | 40209.9
+AdaLife    : 67.97% | 57.16% | 32.03% | 17.86% | 99.91% | 55644.27 | 23189.8
+RUN END   : 2026-12-10T20:19:06+05:30
+
+RUN START : 2026-12-10T20:19:24+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=100000 files=1000 capacity=1500.00 MiB eta=1.000 window=10000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 72.09% | 71.34% | 27.91% | 27.62% | 99.72% | 4551.34 | 158.3
+LRU        : 76.76% | 76.27% | 23.24% | 22.95% | 99.88% | 4855.74 | 40.2
+LFU        : 80.93% | 80.31% | 19.07% | 18.77% | 99.90% | 5061.74 | 78.4
+SIEVE      : 81.55% | 81.12% | 18.45% | 18.15% | 99.90% | 5106.93 | 66.5
+CTD        : 71.78% | 71.06% | 28.22% | 27.94% | 99.76% | 49761.80 | 1238.6
+Paper-Proposed : 66.79% | 57.07% | 33.21% | 32.38% | 99.70% | 40476.80 | 35754.9
+AdaLife    : 78.94% | 71.62% | 21.06% | 14.59% | 99.75% | 61753.43 | 23014.2
+RUN END   : 2026-12-10T20:19:24+05:30
+
+RUN START : 2026-12-10T20:21:24+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=200000 files=10000 capacity=12500.00 MiB eta=1.000 window=20000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 75.48% | 74.91% | 24.52% | 23.28% | 99.99% | 9990.67 | 140.2
+LRU        : 79.18% | 78.71% | 20.82% | 19.58% | 99.99% | 10382.91 | 10.5
+LFU        : 82.11% | 81.64% | 17.89% | 16.64% | 99.99% | 10669.00 | 93.0
+SIEVE      : 82.14% | 81.66% | 17.86% | 16.61% | 99.98% | 10671.57 | 62.6
+CTD        : 74.77% | 74.16% | 25.23% | 23.84% | 99.95% | 69440.20 | 9302.8
+Paper-Proposed : 74.77% | 74.16% | 25.23% | 0.35% | 97.05% | 69339.30 | 102272.4
+AdaLife    : 82.19% | 81.70% | 17.81% | 0.00% | 87.91% | 116184.15 | 152871.6
+RUN END   : 2026-12-10T20:21:24+05:30
+
+RUN START : 2026-12-10T20:23:10+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=200000 files=10000 capacity=125.00 MiB eta=1.000 window=20000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 75.47% | 74.90% | 24.53% | 23.29% | 99.97% | 9989.29 | 138.5
+LRU        : 79.17% | 78.70% | 20.83% | 19.60% | 99.96% | 10381.65 | 41.8
+LFU        : 82.09% | 81.61% | 17.91% | 16.66% | 99.96% | 10666.61 | 78.2
+SIEVE      : 82.12% | 81.63% | 17.89% | 16.63% | 100.00% | 10668.97 | 72.1
+CTD        : 74.77% | 74.16% | 25.23% | 23.84% | 99.99% | 69438.71 | 10130.2
+Paper-Proposed : 74.77% | 74.16% | 25.23% | 0.59% | 97.15% | 69354.85 | 104114.9
+AdaLife    : 82.19% | 81.70% | 17.81% | 0.00% | 88.00% | 116184.15 | 85389.2
+RUN END   : 2026-12-10T20:23:10+05:30
+
+RUN START : 2026-12-10T20:28:11+05:30
+LOG FILE  : logs/baseline_runs.log
+CONFIG    : seed=42 requests=200000 files=10000 capacity=75.00 MiB eta=0.900 window=20000 concurrent=false
+METRICS   : hit_rate | byte_hit_rate | miss_rate | eviction_rate | utilization | total_utility | avg_ns/request
+FIFO       : 57.05% | 56.68% | 42.95% | 42.21% | 99.98% | 6645.85 | 182.0
+LRU        : 61.55% | 61.31% | 38.45% | 37.71% | 99.96% | 7124.64 | 41.4
+LFU        : 67.53% | 67.17% | 32.47% | 31.72% | 100.00% | 7719.97 | 117.7
+SIEVE      : 67.86% | 67.51% | 32.14% | 31.39% | 99.98% | 7754.26 | 86.0
+CTD        : 56.62% | 56.22% | 43.38% | 42.64% | 99.95% | 64647.53 | 13356.0
+Paper-Proposed : 56.35% | 55.80% | 43.65% | 42.88% | 99.99% | 60574.40 | 220267.6
+AdaLife    : 69.09% | 68.80% | 30.91% | 13.92% | 99.78% | 94608.91 | 107952.9
+RUN END   : 2026-12-10T20:28:11+05:30
+

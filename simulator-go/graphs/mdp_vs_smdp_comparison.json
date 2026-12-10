@@ -1,126 +1,126 @@
 {
-  "timestamp": "2026-11-14T17:57:54Z",
+  "timestamp": "2026-12-10T14:58:11Z",
   "title": "Table III: Hit rate for MDP and SMDP under different time quotas and request rates",
   "results": [
     {
       "Quota": 0.2,
       "Lambda": 5,
-      "MDPHitCount": 443,
-      "SMDPHitCount": 440,
-      "MDPHitRate": 44.3,
-      "SMDPHitRate": 44
+      "MDPHitCount": 191,
+      "SMDPHitCount": 184,
+      "MDPHitRate": 19.1,
+      "SMDPHitRate": 18.4
     },
     {
       "Quota": 0.4,
       "Lambda": 5,
-      "MDPHitCount": 333,
-      "SMDPHitCount": 440,
-      "MDPHitRate": 33.300000000000004,
-      "SMDPHitRate": 44
+      "MDPHitCount": 127,
+      "SMDPHitCount": 184,
+      "MDPHitRate": 12.7,
+      "SMDPHitRate": 18.4
     },
     {
       "Quota": 0.6,
       "Lambda": 5,
-      "MDPHitCount": 271,
-      "SMDPHitCount": 440,
-      "MDPHitRate": 27.1,
-      "SMDPHitRate": 44
+      "MDPHitCount": 98,
+      "SMDPHitCount": 184,
+      "MDPHitRate": 9.8,
+      "SMDPHitRate": 18.4
     },
     {
       "Quota": 0.8,
       "Lambda": 5,
-      "MDPHitCount": 227,
-      "SMDPHitCount": 440,
-      "MDPHitRate": 22.7,
-      "SMDPHitRate": 44
+      "MDPHitCount": 77,
+      "SMDPHitCount": 184,
+      "MDPHitRate": 7.7,
+      "SMDPHitRate": 18.4
     },
     {
       "Quota": 1,
       "Lambda": 5,
-      "MDPHitCount": 200,
-      "SMDPHitCount": 440,
-      "MDPHitRate": 20,
-      "SMDPHitRate": 44
+      "MDPHitCount": 67,
+      "SMDPHitCount": 184,
+      "MDPHitRate": 6.7,
+      "SMDPHitRate": 18.4
     },
     {
       "Quota": 0.2,
       "Lambda": 1.66,
-      "MDPHitCount": 271,
-      "SMDPHitCount": 258,
-      "MDPHitRate": 27.1,
-      "SMDPHitRate": 25.8
+      "MDPHitCount": 98,
+      "SMDPHitCount": 104,
+      "MDPHitRate": 9.8,
+      "SMDPHitRate": 10.4
     },
     {
       "Quota": 0.4,
       "Lambda": 1.66,
-      "MDPHitCount": 177,
-      "SMDPHitCount": 258,
-      "MDPHitRate": 17.7,
-      "SMDPHitRate": 25.8
+      "MDPHitCount": 58,
+      "SMDPHitCount": 104,
+      "MDPHitRate": 5.800000000000001,
+      "SMDPHitRate": 10.4
     },
     {
       "Quota": 0.6,
       "Lambda": 1.66,
-      "MDPHitCount": 134,
-      "SMDPHitCount": 258,
-      "MDPHitRate": 13.4,
-      "SMDPHitRate": 25.8
+      "MDPHitCount": 34,
+      "SMDPHitCount": 104,
+      "MDPHitRate": 3.4000000000000004,
+      "SMDPHitRate": 10.4
     },
     {
       "Quota": 0.8,
       "Lambda": 1.66,
-      "MDPHitCount": 102,
-      "SMDPHitCount": 258,
-      "MDPHitRate": 10.2,
-      "SMDPHitRate": 25.8
+      "MDPHitCount": 24,
+      "SMDPHitCount": 104,
+      "MDPHitRate": 2.4,
+      "SMDPHitRate": 10.4
     },
     {
       "Quota": 1,
       "Lambda": 1.66,
-      "MDPHitCount": 78,
-      "SMDPHitCount": 258,
-      "MDPHitRate": 7.8,
-      "SMDPHitRate": 25.8
+      "MDPHitCount": 19,
+      "SMDPHitCount": 104,
+      "MDPHitRate": 1.9,
+      "SMDPHitRate": 10.4
     },
     {
       "Quota": 0.2,
       "Lambda": 1,
-      "MDPHitCount": 200,
-      "SMDPHitCount": 188,
-      "MDPHitRate": 20,
-      "SMDPHitRate": 18.8
+      "MDPHitCount": 67,
+      "SMDPHitCount": 68,
+      "MDPHitRate": 6.7,
+      "SMDPHitRate": 6.800000000000001
     },
     {
       "Quota": 0.4,
       "Lambda": 1,
-      "MDPHitCount": 117,
-      "SMDPHitCount": 188,
-      "MDPHitRate": 11.700000000000001,
-      "SMDPHitRate": 18.8
+      "MDPHitCount": 28,
+      "SMDPHitCount": 68,
+      "MDPHitRate": 2.8000000000000003,
+      "SMDPHitRate": 6.800000000000001
     },
     {
       "Quota": 0.6,
       "Lambda": 1,
-      "MDPHitCount": 79,
-      "SMDPHitCount": 188,
-      "MDPHitRate": 7.9,
-      "SMDPHitRate": 18.8
+      "MDPHitCount": 19,
+      "SMDPHitCount": 68,
+      "MDPHitRate": 1.9,
+      "SMDPHitRate": 6.800000000000001
     },
     {
       "Quota": 0.8,
       "Lambda": 1,
-      "MDPHitCount": 55,
-      "SMDPHitCount": 188,
-      "MDPHitRate": 5.5,
-      "SMDPHitRate": 18.8
+      "MDPHitCount": 11,
+      "SMDPHitCount": 68,
+      "MDPHitRate": 1.0999999999999999,
+      "SMDPHitRate": 6.800000000000001
     },
     {
       "Quota": 1,
       "Lambda": 1,
-      "MDPHitCount": 45,
-      "SMDPHitCount": 188,
-      "MDPHitRate": 4.5,
-      "SMDPHitRate": 18.8
+      "MDPHitCount": 7,
+      "SMDPHitCount": 68,
+      "MDPHitRate": 0.7000000000000001,
+      "SMDPHitRate": 6.800000000000001
     }
   ]
 }

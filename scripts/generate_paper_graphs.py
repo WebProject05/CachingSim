@@ -51,11 +51,23 @@ def ensure_dirs(*paths):
 
 
 def save_fig(fig, output_dirs, filename_base):
+    import time
     for d in output_dirs:
         png_path = os.path.join(d, f"{filename_base}.png")
         svg_path = os.path.join(d, f"{filename_base}.svg")
-        fig.savefig(png_path, dpi=300, bbox_inches='tight')
-        fig.savefig(svg_path, format='svg', bbox_inches='tight')
+        for attempt in range(5):
+            try:
+                fig.savefig(png_path, dpi=300, bbox_inches='tight')
+                fig.savefig(svg_path, format='svg', bbox_inches='tight')
+                break
+            except OSError:
+                time.sleep(0.5)
+        else:
+            try:
+                fig.savefig(png_path, dpi=300, bbox_inches='tight')
+                fig.savefig(svg_path, format='svg', bbox_inches='tight')
+            except Exception as e:
+                print(f"Warning: could not save to {d}: {e}")
     plt.close(fig)
     print(f"[+] Generated: {filename_base}.png & .svg")
 
